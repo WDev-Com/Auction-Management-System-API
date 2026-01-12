@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Rushikesh WorkSpace\\Web Apps\\AuctionManagementSystemAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67BDBD3E-5F67-44FF-99CF-A7B591353DE1}|AuctionManagementSystemAPI\\AuctionManagementSystemAPI.csproj|c:\\rushikesh workspace\\web apps\\auctionmanagementsystemapi\\auctionmanagementsystemapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67BDBD3E-5F67-44FF-99CF-A7B591353DE1}|AuctionManagementSystemAPI\\AuctionManagementSystemAPI.csproj|solutionrelative:auctionmanagementsystemapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67BDBD3E-5F67-44FF-99CF-A7B591353DE1}|AuctionManagementSystemAPI\\AuctionManagementSystemAPI.csproj|c:\\rushikesh workspace\\web apps\\auctionmanagementsystemapi\\auctionmanagementsystemapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67BDBD3E-5F67-44FF-99CF-A7B591353DE1}|AuctionManagementSystemAPI\\AuctionManagementSystemAPI.csproj|solutionrelative:auctionmanagementsystemapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67BDBD3E-5F67-44FF-99CF-A7B591353DE1}|AuctionManagementSystemAPI\\AuctionManagementSystemAPI.csproj|c:\\rushikesh workspace\\web apps\\auctionmanagementsystemapi\\auctionmanagementsystemapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67BDBD3E-5F67-44FF-99CF-A7B591353DE1}|AuctionManagementSystemAPI\\AuctionManagementSystemAPI.csproj|solutionrelative:auctionmanagementsystemapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Rushikesh WorkSpace\\Web Apps\\AuctionManagementSystemAPI\\AuctionManagementSystemAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuctionManagementSystemAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Rushikesh WorkSpace\\Web Apps\\AuctionManagementSystemAPI\\AuctionManagementSystemAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuctionManagementSystemAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T06:43:25.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Rushikesh WorkSpace\\Web Apps\\AuctionManagementSystemAPI\\AuctionManagementSystemAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "AuctionManagementSystemAPI\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Rushikesh WorkSpace\\Web Apps\\AuctionManagementSystemAPI\\AuctionManagementSystemAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "AuctionManagementSystemAPI\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:35:08.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Rushikesh WorkSpace\\Web Apps\\AuctionManagementSystemAPI\\AuctionManagementSystemAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "AuctionManagementSystemAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Rushikesh WorkSpace\\Web Apps\\AuctionManagementSystemAPI\\AuctionManagementSystemAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "AuctionManagementSystemAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:28:21.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
